@@ -1,0 +1,34 @@
+{
+  "medidas": {
+  
+    "voltaje_primario_kv": { "unidad": "kV", "valor_inicial": 34.5 },
+    "voltaje_secundario_kv": { "unidad": "kV", "valor_inicial": 13.2 },
+    "corriente_primario_a": { "unidad": "A", "valor_inicial": 0.0 },
+    "corriente_secundario_a": { "unidad": "A", "valor_inicial": 0.0 },
+    "temperatura_aceite_c": { "unidad": "°C", "valor_inicial": 45 },
+    "temperatura_devanado_c": { "unidad": "°C", "valor_inicial": 55 },
+    "presion_aceite_kpa": { "unidad": "kPa", "valor_inicial": 120 },
+    "nivel_aceite_pct": { "unidad": "%", "valor_inicial": 95 },
+    "flujo_aceite_lpm": { "unidad": "L/min", "valor_inicial": 20 },
+    "oltc_posicion": { "unidad": "tap", "valor_inicial": 0 }
+  },
+  "estados": {
+    "ventilador": { "tipo": "bool", "valor_inicial": 0 },
+    "bomba_aceite": { "tipo": "bool", "valor_inicial": 0 },
+    "alarma_buchholz": { "tipo": "bool", "valor_inicial": 0 },
+    "disparo_presion": { "tipo": "bool", "valor_inicial": 0 },
+    "brk_hv_closed": { "tipo": "bool", "valor_inicial": 1 },
+    "brk_lv_closed": { "tipo": "bool", "valor_inicial": 1 }
+  },
+  "alarmas": {
+    "sobrevoltaje": { "tipo": "bool", "valor_inicial": 0 },
+    "sobrecorriente": { "tipo": "bool", "valor_inicial": 0 },
+    "sobrecarga": { "tipo": "bool", "valor_inicial": 0 },
+    "cortocircuito": { "tipo": "bool", "valor_inicial": 0 },
+    "alta_temp_aceite": { "tipo": "bool", "valor_inicial": 0 },
+    "muy_alta_temp_aceite": { "tipo": "bool", "valor_inicial": 0 },
+    "nivel_bajo_aceite": { "tipo": "bool", "valor_inicial": 0 },
+    "gas_buchholz": { "tipo": "bool", "valor_inicial": 0 },
+    "disparo_general": { "tipo": "bool", "valor_inicial": 0 }
+  }
+}
